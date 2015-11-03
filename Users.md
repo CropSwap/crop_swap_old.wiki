@@ -83,6 +83,8 @@ Dummy JSON:
   ]
 }
 
+
+
 4) Delete a user
   # DELETE /users/1
   # DELETE /users/1.json
